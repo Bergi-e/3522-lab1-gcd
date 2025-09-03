@@ -11,8 +11,8 @@
 #include "gcd.cpp"
 
 int main() {
-    const int a = 95760574;
-    const int b = 96879562;
+    const int a = 5764375;
+    const int b = 46875;
     int gcdValue = gcd(a,b);
     std::cout << "Find the GCD of " << a << " " << b << ". gcd should be " << gcdValue << std::endl;
     return 0;
